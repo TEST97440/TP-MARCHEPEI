@@ -27,6 +27,8 @@ sudo cp /root/lynis_apres.txt /root/ports_apres.txt /home/user/
 sudo chown user: /home/user/lynis_apres.txt /home/user/ports_apres.txt
 ls -l /home/user/*.txt
 
+type C:\Users\ADMIN\.ssh\id_ed25519.pub | ssh user@10.10.3.5 "mkdir -p ~/.ssh && chmod 700 ~/.ssh && tr -d '\r' >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
+
 scp user@10.10.3.5:~/lynis_*.txt .
 scp user@10.10.3.5:~/ports_*.txt .
 scp user@10.10.1.10:~/audit_*.txt .
