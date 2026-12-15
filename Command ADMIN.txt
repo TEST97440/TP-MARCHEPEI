@@ -23,3 +23,6 @@ EOF
 
 sudo sshd -t && sudo systemctl reload ssh
 
+sudo cp /root/lynis_apres.txt /root/ports_apres.txt /home/user/
+sudo chown user: /home/user/lynis_apres.txt /home/user/ports_apres.txt
+ls -l /home/user/*.txt
